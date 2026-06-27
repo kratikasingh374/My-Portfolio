@@ -1,0 +1,38 @@
+:root {
+  --violet-900: #4C1D95;
+  --violet-700: #6D28D9;
+  --violet-500: #7C3AED;
+  --violet-300: #A78BFA;
+  --lavender-50: #F6F3FF;
+  --ink: #1E1B2E;
+  --ink-soft: #5B5570;
+  --white: #FFFFFF;
+  --border: #E9E4FB;
+  --shadow: 0 20px 40px -20px rgba(76, 29, 149, 0.25);
+  --font-display: "Sora", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+:focus-visible {
+  outline: 2px solid var(--violet-500);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
